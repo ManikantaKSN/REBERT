@@ -92,7 +92,7 @@ Training and evaluation logs will be output to the console and saved in specifie
 
 ## Contributors
 - D Hriday - 210010016@iitdh.ac.in,
-- KSN Manikanta - 210010050@iitdh.ac.in,
+- KSN Manikanta - 210010050@iitdh.ac.in / kattasreenagamanikanta@gmail.com,
 - M Suresh - 210010030@iitdh.ac.in
 
 ## License
